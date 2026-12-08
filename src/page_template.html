@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aston Martin Lagonda | Credit Approval Memo (practice)</title>
+<script>__CHARTJS__</script>
+<style>
+:root{--navy:#002D72;--blue:#056DAE;--sky:#E8F1FA;--line:#D5DAE1;--ink:#1F2933;--grey:#6B7280;--red:#C8102E;--green:#1E7B4F;--amber:#B26B00}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--ink);background:#F5F7FA;font-size:15px;line-height:1.5}
+header{background:var(--navy);color:#fff;padding:22px 0 18px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+header .kicker{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#9CC3E8}
+header h1{margin:4px 0 6px;font-size:28px;font-weight:700}
+header p{margin:0;color:#D6E4F2;max-width:820px}
+nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+nav .wrap{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:var(--navy);text-decoration:none;font-weight:600;font-size:13.5px;padding:12px 12px;border-bottom:3px solid transparent}
+nav a:hover{border-bottom-color:var(--blue)}
+section{padding:26px 0 6px}
+h2{color:var(--navy);font-size:21px;margin:0 0 4px}
+h2 .tag{font-size:11.5px;font-weight:700;color:#fff;background:var(--blue);border-radius:3px;padding:2px 7px;margin-left:8px;vertical-align:middle;letter-spacing:.03em}
+.lead{color:#3B4A5A;margin:0 0 14px;max-width:900px}
+.card{background:#fff;border:1px solid var(--line);border-radius:6px;padding:16px 18px;margin-bottom:16px}
+.verdict{background:var(--navy);color:#fff;border-radius:6px;padding:18px 20px;margin:-34px 0 6px;position:relative;box-shadow:0 6px 18px rgba(0,45,114,.18)}
+.verdict b{color:#fff}.verdict .label{display:inline-block;background:var(--red);font-weight:700;font-size:12px;padding:3px 8px;border-radius:3px;margin-right:8px;letter-spacing:.05em}
+.kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:14px 0}
+.kpi{background:#fff;border:1px solid var(--line);border-top:3px solid var(--blue);border-radius:4px;padding:10px 12px}
+.kpi .v{font-size:22px;font-weight:700;color:var(--navy)}.kpi .k{font-size:12px;color:var(--grey)}
+.kpi.bad{border-top-color:var(--red)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{background:var(--navy);color:#fff;text-align:left;padding:7px 8px;font-weight:600}
+td{padding:6px 8px;border-bottom:1px solid var(--line)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+tr.sub td{color:var(--grey);font-size:12.5px}
+.neg{color:var(--red)}.pos{color:var(--green)}
+.controls{display:grid;grid-template-columns:repeat(4,1fr);gap:12px 18px;margin-bottom:10px}
+.controls label{font-size:12.5px;color:#3B4A5A;display:block}
+.controls output{font-weight:700;color:var(--navy);float:right}
+input[type=range]{width:100%;accent-color:var(--blue)}
+.seg{display:inline-flex;border:1px solid var(--blue);border-radius:4px;overflow:hidden;margin-bottom:12px}
+.seg button{border:0;background:#fff;color:var(--blue);padding:7px 14px;font-weight:600;cursor:pointer;font-size:13px}
+.seg button.on{background:var(--blue);color:#fff}
+.chartbox{position:relative;height:260px}
+.note{font-size:12.5px;color:var(--grey)}
+.pill{display:inline-block;font-size:11.5px;font-weight:700;border-radius:10px;padding:1px 8px}
+.pill.h{background:#FBE4E7;color:var(--red)}.pill.m{background:#FFF2D9;color:var(--amber)}.pill.l{background:#E3F3EA;color:var(--green)}
+.diagram{display:grid;grid-template-columns:1fr 70px 1fr;align-items:center;gap:0}
+.box{border:2px solid var(--navy);border-radius:6px;padding:10px 12px;background:#fff;font-size:13px}
+.box h4{margin:0 0 4px;color:var(--navy);font-size:14px}
+.box.new{border-color:var(--red)}
+.arrow{text-align:center;color:var(--red);font-weight:700;font-size:12px}
+.stack{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.tranche{border-radius:4px;padding:6px 10px;color:#fff;font-size:12.5px;display:flex;justify-content:space-between}
+details{border:1px solid var(--line);border-radius:6px;background:#fff;margin-bottom:10px}
+summary{cursor:pointer;padding:12px 14px;font-weight:700;color:var(--navy)}
+details div{padding:0 14px 12px}
+.timer{font-weight:700;color:var(--red)}
+footer{padding:24px 0 40px;color:var(--grey);font-size:12.5px}
+footer a{color:var(--blue)}
+@media(max-width:860px){.kpis{grid-template-columns:repeat(3,1fr)}.grid2,.controls{grid-template-columns:1fr 1fr}.diagram{grid-template-columns:1fr}}
+@media(max-width:520px){.kpis,.grid2,.controls{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="kicker">Credit approval memo &middot; practice project &middot; data to 30 September 2026</div>
+  <h1>Aston Martin Lagonda: can it carry its debt to 2029?</h1>
+  <p>A one-page credit case built from public filings: the company's financials and key credit drivers, a base and downside projection, a review of its debt documents, and the committee pitch.</p>
+</div></header>
+<nav><div class="wrap">
+  <a href="#credit">1. Credit analysis</a><a href="#projection">2. Projection</a><a href="#docs">3. Documents</a><a href="#committee">4. Committee</a><a href="#sources">Sources</a>
+</div></nav>
+
+<div class="wrap">
+  <div class="verdict" style="margin-top:22px">
+    <span class="label">DECLINE AS PROPOSED</span>
+    <b>Recommendation on a hypothetical £100m super senior working-capital facility.</b>
+    Net leverage is <b id="vLev"></b> on LTM adjusted EBITDA of <b id="vEb"></b>, free cash flow is still negative, and the base case runs out of liquidity before
+    <b id="vNotes"></b> of secured notes mature in March 2029. Reconsider only as a 12&ndash;18 month, asset-backed, super senior facility with a £150m minimum-liquidity covenant.
+  </div>
+  <div class="kpis" id="kpis"></div>
+</div>
+
+<section id="credit"><div class="wrap">
+  <h2>1. Credit analysis <span class="tag">JD: business model, financial performance, key credit drivers</span></h2>
+  <p class="lead">Revenue fell 21% in 2025 and EBITDA dropped by 60%, pushing leverage to 12.8x. The first nine months of 2026 show a recovery led by the Valhalla, but cash burn continues.</p>
+  <div class="grid2">
+    <div class="card"><div class="chartbox"><canvas id="cHist"></canvas></div><p class="note">Bars: adjusted EBITDA (£m). Line: net debt / adjusted EBITDA. Recomputed ratios match the company's reported 2.7x, 4.3x, 12.8x and 6.7x.</p></div>
+    <div class="card"><table id="tHist"></table><p class="note">LTM = FY2025 &minus; 9M 2025 + 9M 2026. Interest cover = adjusted EBITDA / net cash interest paid.</p></div>
+  </div>
+  <div class="card">
+    <table>
+      <tr><th>Key credit driver</th><th>Why it matters</th><th>Current read</th><th>Trend</th></tr>
+      <tr><td><b>Volume and mix</b></td><td>Specials carry the highest prices; one model can make the year</td><td>9M 2026 volumes +12%; gross margin 35.2%</td><td><span class="pill l">Improving</span></td></tr>
+      <tr><td><b>Cash burn vs. capex</b></td><td>£300m+ capex plus £160&ndash;200m interest every year</td><td id="drvFcf"></td><td><span class="pill h">Weak</span></td></tr>
+      <tr><td><b>Refinancing access</b></td><td>£1.35bn of notes due March 2029</td><td>Latest money came from private credit at SONIA + 6.75%</td><td><span class="pill h">Weak</span></td></tr>
+      <tr><td><b>Shareholder support</b></td><td>The Yew Tree Consortium has injected equity and loans repeatedly</td><td>Supportive, not committed</td><td><span class="pill m">Watch</span></td></tr>
+    </table>
+  </div>
+</div></section>
+
+<section id="projection"><div class="wrap">
+  <h2>2. Projection and stress test <span class="tag">JD: projection modelling, risk/return assessment</span></h2>
+  <p class="lead">2026 bridges the reported nine months with an assumed Q4. 2027&ndash;2028 are scenarios: move the sliders to see when liquidity breaks the £150m floor.</p>
+  <div class="card">
+    <div class="seg" id="seg"><button data-c="base" class="on">Base case</button><button data-c="downside">Downside</button></div>
+    <div class="controls" id="controls"></div>
+    <div class="grid2">
+      <div><div class="chartbox"><canvas id="cLiq"></canvas></div></div>
+      <div><table id="tProj"></table></div>
+    </div>
+    <p class="note" id="projNote"></p>
+  </div>
+</div></section>
+
+<section id="docs"><div class="wrap">
+  <h2>3. Documentation review <span class="tag">JD: deal structures properly documented</span></h2>
+  <p class="lead">In July 2026 new lenders took a first claim on assets placed in a new subsidiary. This is a <b>drop-down financing</b>, and it moved existing noteholders down the line.</p>
+  <div class="card"><table id="tDebt"></table><p class="note">From company announcements and press reports. The full indenture and facility agreement were not reviewed.</p></div>
+  <div class="grid2">
+    <div class="card">
+      <div class="diagram">
+        <div class="box"><h4>Restricted group</h4>Operating companies, plants, most assets<div class="stack">
+          <div class="tranche" style="background:var(--navy)"><span>2029 senior secured notes</span><span>£1.35bn</span></div>
+          <div class="tranche" style="background:#7F8FA6"><span>Super senior RCF (repaid Jul-26)</span><span>£170m</span></div></div></div>
+        <div class="arrow">brand &amp; IP<br>&rarr;<br>moved</div>
+        <div class="box new"><h4>New subsidiary (reported: Cayman)</h4>Brand and naming rights, certain other assets<div class="stack">
+          <div class="tranche" style="background:var(--red)"><span>HPS term loan, first claim</span><span>£450m</span></div>
+          <div class="tranche" style="background:#E58A97"><span>Delayed draw (undrawn)</span><span>£100m</span></div></div></div>
+      </div>
+      <p class="note">Bondholders owed about £1.3bn sent a letter before action, arguing the transfer moved prime collateral out of their reach.</p>
+    </div>
+    <div class="card">
+      <b style="color:var(--navy)">Recovery if it defaults (illustrative)</b>
+      <div class="controls" id="recControls" style="grid-template-columns:1fr 1fr;margin-top:8px"></div>
+      <div class="chartbox" style="height:200px"><canvas id="cRec"></canvas></div>
+      <p class="note" id="recNote"></p>
+    </div>
+  </div>
+  <div class="grid2">
+    <div class="card"><b style="color:var(--navy)">Incurrence vs. maintenance covenants</b>
+      <p>High-yield notes usually have only <b>incurrence</b> covenants: they are tested when the company acts (adds debt, grants a lien, makes an investment, designates an unrestricted subsidiary). Baskets in them can allow a drop-down. Bank loans often add <b>maintenance</b> covenants tested every quarter, such as leverage or minimum liquidity, which warn the lender earlier.</p></div>
+    <div class="card"><b style="color:var(--navy)">What I would ask Legal to check</b>
+      <table><tr><th>Clause</th><th>Question</th></tr>
+      <tr><td>Investments / unrestricted subsidiaries</td><td>How much value can still leave the credit group? Is there a blocker on moving material IP?</td></tr>
+      <tr><td>Permitted liens and debt</td><td>After HPS and the £100m junior capacity, what can still rank ahead of a new facility?</td></tr>
+      <tr><td>Asset sales</td><td>Does the reported branding-rights sale trigger an asset-sale offer? Where do proceeds go?</td></tr>
+      <tr><td>Cross-default</td><td>If bondholders win in court, could debt accelerate, and what happens to our facility?</td></tr></table></div>
+  </div>
+</div></section>
+
+<section id="committee"><div class="wrap">
+  <h2>4. Credit committee <span class="tag">JD: presenting in credit committees</span></h2>
+  <p class="lead">The three-minute pitch, then the questions the committee would ask. Open each question, answer it out loud in 30 seconds, then compare.</p>
+  <div class="card">
+    <b style="color:var(--navy)">Three-minute pitch</b> <span class="timer" id="timer">3:00</span> <button id="tBtn" style="margin-left:8px">Start</button>
+    <ol>
+      <li><b>Recommendation.</b> Decline the £100m facility as proposed. Internal view CCC+, in line with the agencies.</li>
+      <li><b>Why.</b> <span id="pWhy"></span></li>
+      <li><b>The documents.</b> The July drop-down shows new money can rank ahead of existing secured lenders, so any facility must block further leakage.</li>
+      <li><b>What would change my mind.</b> Two quarters of positive free cash flow and a refinancing of the 2029 notes.</li>
+      <li><b>Terms if we must lend.</b> 12&ndash;18 months, super senior on receivables and inventory, borrowing base, £150m minimum liquidity tested monthly.</li>
+    </ol>
+  </div>
+  <details><summary>Q1. Give me your recommendation in 30 seconds.</summary><div>Decline as proposed. Leverage is about 6.7x, free cash flow is still negative, and in our base case liquidity falls below £150m in 2027 and runs out in 2028, ahead of £1.35bn of notes due March 2029. We would only lend short-dated, super senior and asset-backed, with a monthly liquidity covenant.</div></details>
+  <details><summary>Q2. The committee thinks your base case is too pessimistic. How do you respond?</summary><div>Even if margins reach management's ambitions, interest of about £200m and capex of £300m+ consume most of the EBITDA, so free cash flow stays thin. The decision does not rest on the base case: the downside shows interest cover below 1.0x in 2027, and the documents allow new money to rank ahead of us. Our proposed terms protect the bank in both cases.</div></details>
+  <details><summary>Q3. What would make you change your recommendation?</summary><div>Two consecutive quarters of positive free cash flow, net leverage below 5x, and a completed refinancing or extension of the March 2029 notes. On the documentation side, a blocker on further transfers of material IP.</div></details>
+</div></section>
+
+<section id="sources"><div class="wrap">
+  <h2>Sources</h2>
+  <div class="card"><ol id="srcList" style="margin:0;padding-left:20px;font-size:13.5px"></ol></div>
+</div></section>
+<footer><div class="wrap">Practice project by Jane Lee, built from public company disclosures and press reports. Not affiliated with Citi or Aston Martin. Projections are the author's assumptions. Not investment advice.</div></footer>
+
+<script>
+const M = __MODEL__;
+const SRC = __SOURCES__;
+const fmt=(v,d=0)=>v==null?'n/a':v.toLocaleString('en-GB',{minimumFractionDigits:d,maximumFractionDigits:d});
+const x=(v)=>v.toFixed(1)+'x';
+const gbp=(v)=>(v<0?'−':'')+'£'+fmt(Math.abs(v))+'m';
+const NAVY='#002D72',BLUE='#056DAE',LIGHT='#8FB8DE',RED='#C8102E',GREY='#6B7280';
+Chart.defaults.font.family='"Helvetica Neue",Helvetica,Arial,sans-serif';Chart.defaults.color='#3B4A5A';
+
+// header
+const L=M.ltm;
+document.getElementById('vLev').textContent=x(L.net_leverage);
+document.getElementById('vEb').textContent='£'+fmt(L.adj_ebitda)+'m';
+document.getElementById('vNotes').textContent='£'+fmt(M.notes_2029_gbp)+'m';
+document.getElementById('drvFcf').textContent='LTM free cash flow '+gbp(L.free_cash_flow);
+const kp=[['£'+fmt(L.revenue)+'m','LTM revenue',0],['£'+fmt(L.adj_ebitda)+'m','LTM adj. EBITDA',0],['£'+fmt(L.net_debt)+'m','Net debt, Sep-26',1],
+ [x(L.net_leverage),'Net debt / EBITDA',1],['£'+fmt(L.liquidity)+'m','Liquidity, Sep-26',0],['Mar-2029','£'+fmt(M.notes_2029_gbp)+'m notes due',1]];
+document.getElementById('kpis').innerHTML=kp.map(k=>`<div class="kpi ${k[2]?'bad':''}"><div class="v">${k[0]}</div><div class="k">${k[1]}</div></div>`).join('');
+
+// history
+const H=M.history;
+new Chart(document.getElementById('cHist'),{data:{labels:[...H.map(h=>h.period),'LTM Sep-26'],datasets:[
+ {type:'bar',label:'Adj. EBITDA (£m)',data:[...H.map(h=>h.adj_ebitda),L.adj_ebitda],backgroundColor:[LIGHT,LIGHT,LIGHT,BLUE],yAxisID:'y',order:1},
+ {type:'line',label:'Net debt / EBITDA',data:[...H.map(h=>h.net_leverage),L.net_leverage],borderColor:NAVY,backgroundColor:NAVY,yAxisID:'y1',tension:.2,order:0,borderWidth:3,pointRadius:5}]},
+ options:{maintainAspectRatio:false,plugins:{legend:{position:'bottom'}},scales:{y:{title:{display:true,text:'£m'},grid:{color:'#EEF1F5'}},y1:{position:'right',title:{display:true,text:'x'},grid:{display:false},min:0}}}});
+const hrow=(lab,f,d=0,cls)=>`<tr><td>${lab}</td>${H.map(h=>`<td class="n ${cls?cls(f(h)):''}">${typeof f(h)==='string'?f(h):fmt(f(h),d)}</td>`).join('')}<td class="n"><b>${(()=>{const v=f(L);return v==null?'n/a':(typeof v==='string'?v:fmt(v,d))})()}</b></td></tr>`;
+document.getElementById('tHist').innerHTML=`<tr><th>£m</th>${H.map(h=>`<th class="n">${h.period}</th>`).join('')}<th class="n">LTM Sep-26</th></tr>`+
+ hrow('Revenue',h=>h.revenue)+hrow('Adj. EBITDA',h=>h.adj_ebitda)+hrow('EBITDA margin',h=>(h.ebitda_margin*100).toFixed(0)+'%')+
+ hrow('Free cash flow',h=>h.free_cash_flow,0,v=>v<0?'neg':'')+hrow('Net debt',h=>h.net_debt)+hrow('Liquidity',h=>h.liquidity)+
+ hrow('Net debt / EBITDA',h=>x(h.net_leverage))+hrow('EBITDA / interest',h=>h.interest_cover==null?null:h.interest_cover.toFixed(2)+'x');
+
+// projection
+const A=M.assumptions;const Y26=M.nine_months['2026'];
+const sliders=[['g27','Revenue growth 2027',-0.15,0.2,0.01,'%'],['g28','Revenue growth 2028',-0.15,0.2,0.01,'%'],['m27','EBITDA margin 2027',0.08,0.3,0.005,'%'],['m28','EBITDA margin 2028',0.08,0.3,0.005,'%'],
+ ['cx','Capex per year (£m)',200,400,10,'m'],['so','SONIA',0.02,0.06,0.0025,'%'],['oc','Lease, tax, other (£m)',0,60,5,'m'],['ml','Minimum liquidity test (£m)',50,250,10,'m']];
+document.getElementById('controls').innerHTML=sliders.map(s=>`<label>${s[1]} <output id="o_${s[0]}"></output><input type="range" id="i_${s[0]}" min="${s[2]}" max="${s[3]}" step="${s[4]}"></label>`).join('');
+let caseName='base';
+function preset(c){const a=A[c];const v={g27:a.rev_growth[0],g28:a.rev_growth[1],m27:a.ebitda_margin[0],m28:a.ebitda_margin[1],cx:a.capex[0],so:A.sonia,oc:a.other_cash[0],ml:A.min_liquidity_test};
+ for(const k in v)document.getElementById('i_'+k).value=v[k];}
+const val=k=>parseFloat(document.getElementById('i_'+k).value);
+let liqChart;
+function run(){
+ sliders.forEach(s=>{const v=val(s[0]);document.getElementById('o_'+s[0]).textContent=s[5]==='%'?(v*100).toFixed(s[0]==='so'?2:1)+'%':'£'+fmt(v);});
+ const q4=A.q4_2026[caseName];const intr=1050*0.10/A.gbpusd+565*0.10375+450*(val('so')+A.sstl_margin)+A.other_interest;
+ const r26={year:'2026E',revenue:Y26.revenue+q4.revenue,ebitda:Y26.adj_ebitda+q4.ebitda,interest:160,fcf:Y26.free_cash_flow+q4.fcf,nd:Y26.net_debt-q4.fcf,liq:Y26.liquidity+q4.fcf};
+ const rows=[r26];[['2027E','g27','m27'],['2028E','g28','m28']].forEach(([yr,g,m])=>{const p=rows[rows.length-1];const rev=p.revenue*(1+val(g));const e=rev*val(m);const f=e-intr-val('cx')-val('oc');
+  rows.push({year:yr,revenue:rev,ebitda:e,interest:intr,fcf:f,nd:p.nd-f,liq:p.liq+f});});
+ const ml=val('ml');
+ const tr=(lab,fn,cls)=>`<tr><td>${lab}</td>${rows.map(r=>{const v=fn(r);return `<td class="n ${cls?cls(r):''}">${v}</td>`}).join('')}</tr>`;
+ document.getElementById('tProj').innerHTML=`<tr><th>£m</th>${rows.map(r=>`<th class="n">${r.year}</th>`).join('')}</tr>`+
+  tr('Revenue',r=>fmt(r.revenue))+tr('Adj. EBITDA',r=>fmt(r.ebitda))+tr('Net cash interest',r=>fmt(r.interest))+tr('Free cash flow',r=>fmt(r.fcf),r=>r.fcf<0?'neg':'pos')+
+  tr('Net debt',r=>fmt(r.nd))+tr('Liquidity',r=>fmt(r.liq),r=>r.liq<ml?'neg':'')+tr('Net debt / EBITDA',r=>x(r.nd/r.ebitda))+tr('EBITDA / interest',r=>(r.ebitda/r.interest).toFixed(2)+'x',r=>r.ebitda/r.interest<1?'neg':'');
+ const breach=rows.find(r=>r.liq<ml);const zero=rows.find(r=>r.liq<0);
+ document.getElementById('projNote').innerHTML=`Run-rate interest from 2027: £${fmt(intr)}m (2029 notes at 10.0% / 10.375%, HPS loan at SONIA + 6.75%, other £${A.other_interest}m; USD at ${A.gbpusd}). `+
+  (breach?`Liquidity falls below the £${fmt(ml)}m floor in <b>${breach.year}</b>`:'Liquidity stays above the floor through 2028')+(zero?` and runs out in <b>${zero.year}</b>.`:'.')+` The March 2029 notes still need refinancing.`;
+ const labels=['Sep-26',...rows.map(r=>'Dec-'+r.year.slice(2,4))];const data=[Y26.liquidity,...rows.map(r=>r.liq)];
+ if(liqChart)liqChart.destroy();
+ liqChart=new Chart(document.getElementById('cLiq'),{type:'line',data:{labels,datasets:[{label:'Liquidity (£m)',data,borderColor:caseName==='base'?BLUE:RED,backgroundColor:caseName==='base'?BLUE:RED,tension:.15},
+  {label:'Minimum liquidity',data:labels.map(()=>ml),borderColor:GREY,borderDash:[4,4],pointRadius:0}]},options:{maintainAspectRatio:false,plugins:{legend:{position:'bottom'}},scales:{y:{grid:{color:'#EEF1F5'}}}}});
+
+}
+document.querySelectorAll('#seg button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#seg button').forEach(z=>z.classList.remove('on'));b.classList.add('on');caseName=b.dataset.c;preset(caseName);run();});
+sliders.forEach(s=>document.getElementById('i_'+s[0]).addEventListener('input',run));
+
+// debt table
+document.getElementById('tDebt').innerHTML='<tr><th>Instrument</th><th class="n">Amount</th><th>Coupon</th><th>Maturity</th><th>Ranking / security</th><th>Status</th></tr>'+
+ M.debt.map(d=>`<tr><td>${d.instrument}</td><td class="n">${d.currency==='USD'?'$':'£'}${fmt(+d.principal_ccy_m)}m</td><td>${d.coupon}</td><td>${d.maturity}</td><td>${d.ranking}</td><td>${d.status}</td></tr>`).join('');
+
+// recovery
+const rs=[['se','Stressed EBITDA (£m)',100,400,5,'m'],['ev','EV multiple at default',4,9,0.5,'x'],['ip','Value in IP subsidiary',0.1,0.6,0.05,'%'],['ad','Admin cost',0.02,0.1,0.01,'%']];
+document.getElementById('recControls').innerHTML=rs.map(s=>`<label>${s[1]} <output id="o_${s[0]}"></output><input type="range" id="i_${s[0]}" min="${s[2]}" max="${s[3]}" step="${s[4]}"></label>`).join('');
+document.getElementById('i_se').value=Math.round(M.recovery.stress_ebitda/5)*5;document.getElementById('i_ev').value=A.recovery.ev_multiple;document.getElementById('i_ip').value=A.recovery.ip_share;document.getElementById('i_ad').value=A.recovery.admin_cost;
+rs.forEach(s=>document.getElementById('i_'+s[0]).addEventListener('input',runRec));
+let recChart;
+function runRec(){
+ rs.forEach(s=>{const v=val(s[0]);document.getElementById('o_'+s[0]).textContent=s[5]==='x'?v.toFixed(1)+'x':(s[5]==='m'?'£'+fmt(v):(v*100).toFixed(0)+'%');});
+ const e=val('se');const ev=e*val('ev')*(1-val('ad'));const N=M.notes_2029_gbp,HPS=450;
+ const before=Math.min(N,Math.max(0,ev-Math.min(170,ev)))/N;
+ const ipv=ev*val('ip'),gv=ev-ipv;const hIp=Math.min(HPS,ipv);const def=HPS-hIp;const pool=gv+(ipv-hIp);const tot=def+N;
+ const after=Math.min(N,pool*N/tot)/N;const hps=(hIp+Math.min(def,pool*def/tot))/HPS;
+ if(recChart)recChart.destroy();
+ recChart=new Chart(document.getElementById('cRec'),{type:'bar',data:{labels:['Notes, before Jul-26','Notes, after drop-down','HPS term loan'],datasets:[{data:[before*100,after*100,hps*100],backgroundColor:[LIGHT,RED,NAVY]}]},
+  options:{indexAxis:'y',maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.raw.toFixed(0)+'% recovery'}}},scales:{x:{min:0,max:100,title:{display:true,text:'Recovery (%)'}}}}});
+ document.getElementById('recNote').innerHTML=`Enterprise value £${fmt(ev)}m (${val('ev').toFixed(1)}x stressed EBITDA of £${fmt(e)}m; default set to downside 2028E). Noteholder recovery moves from <b>${(before*100).toFixed(0)}%</b> to <b>${(after*100).toFixed(0)}%</b>; HPS recovers ${(hps*100).toFixed(0)}%. Assumes the HPS shortfall shares pari passu with the notes. Illustrative only.`;
+}
+
+// pitch + timer
+document.getElementById('pWhy').textContent=`Leverage ${x(L.net_leverage)}, LTM free cash flow ${gbp(L.free_cash_flow)}, and liquidity of £${fmt(L.liquidity)}m that our base case uses up before £${fmt(M.notes_2029_gbp)}m of notes mature in March 2029.`;
+let t=180,iv=null;document.getElementById('tBtn').onclick=function(){if(iv){clearInterval(iv);iv=null;this.textContent='Start';return;}t=180;this.textContent='Stop';
+ iv=setInterval(()=>{t--;document.getElementById('timer').textContent=Math.floor(t/60)+':'+String(t%60).padStart(2,'0');if(t<=0){clearInterval(iv);iv=null;document.getElementById('tBtn').textContent='Start';}},1000);};
+
+document.getElementById('srcList').innerHTML=SRC.map(s=>`<li><a href="${s.url}" target="_blank" rel="noopener">${s.title}</a> (${s.date}): ${s.used_for}</li>`).join('');
+preset('base');run();runRec();
+</script>
+</body>
+</html>
