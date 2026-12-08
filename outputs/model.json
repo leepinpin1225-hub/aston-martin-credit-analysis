@@ -1,0 +1,352 @@
+{
+  "assumptions": {
+    "gbpusd": 1.33,
+    "sonia": 0.0375,
+    "sstl_margin": 0.0675,
+    "other_interest": 12.0,
+    "q4_2026": {
+      "base": {
+        "revenue": 570.0,
+        "ebitda": 115.0,
+        "fcf": 28.0
+      },
+      "downside": {
+        "revenue": 520.0,
+        "ebitda": 90.0,
+        "fcf": 0.0
+      }
+    },
+    "years": [
+      2027,
+      2028
+    ],
+    "base": {
+      "rev_growth": [
+        0.08,
+        0.08
+      ],
+      "ebitda_margin": [
+        0.19,
+        0.21
+      ],
+      "capex": [
+        330.0,
+        330.0
+      ],
+      "other_cash": [
+        20.0,
+        20.0
+      ]
+    },
+    "downside": {
+      "rev_growth": [
+        -0.05,
+        0.03
+      ],
+      "ebitda_margin": [
+        0.13,
+        0.14
+      ],
+      "capex": [
+        280.0,
+        280.0
+      ],
+      "other_cash": [
+        20.0,
+        20.0
+      ]
+    },
+    "min_liquidity_test": 150.0,
+    "recovery": {
+      "ev_multiple": 6.0,
+      "ip_share": 0.35,
+      "admin_cost": 0.05
+    }
+  },
+  "history": [
+    {
+      "period": "FY2023",
+      "revenue": 1632.8,
+      "adj_ebitda": 305.9,
+      "ebitda_margin": 0.1873,
+      "gross_margin": 0.3915,
+      "net_debt": 814.3,
+      "liquidity": 393.0,
+      "net_leverage": 2.66,
+      "reported_net_leverage": 2.7,
+      "interest_cover": 2.81,
+      "free_cash_flow": -360.0,
+      "capex": 397.0,
+      "net_cash_interest": 109.0,
+      "volumes": 6620.0
+    },
+    {
+      "period": "FY2024",
+      "revenue": 1583.9,
+      "adj_ebitda": 271.0,
+      "ebitda_margin": 0.1711,
+      "gross_margin": 0.3686,
+      "net_debt": 1162.7,
+      "liquidity": 513.7,
+      "net_leverage": 4.29,
+      "reported_net_leverage": 4.3,
+      "interest_cover": 2.36,
+      "free_cash_flow": -391.6,
+      "capex": 400.6,
+      "net_cash_interest": 114.9,
+      "volumes": 6030.0
+    },
+    {
+      "period": "FY2025",
+      "revenue": 1257.7,
+      "adj_ebitda": 108.1,
+      "ebitda_margin": 0.086,
+      "gross_margin": 0.294,
+      "net_debt": 1380.3,
+      "liquidity": 250.3,
+      "net_leverage": 12.77,
+      "reported_net_leverage": 12.8,
+      "interest_cover": 0.76,
+      "free_cash_flow": -409.9,
+      "capex": 341.0,
+      "net_cash_interest": 143.0,
+      "volumes": 5448.0
+    }
+  ],
+  "ltm": {
+    "period": "LTM Sep-2026",
+    "revenue": 1535.4,
+    "adj_ebitda": 233.0,
+    "free_cash_flow": -220.1,
+    "net_debt": 1570.0,
+    "liquidity": 321.6,
+    "reported_net_leverage": 6.7,
+    "net_leverage": 6.74,
+    "ebitda_margin": 0.1518
+  },
+  "nine_months": {
+    "2025": {
+      "period": "9M2025",
+      "period_type": "ytd",
+      "revenue": 739.6,
+      "gross_profit": 209.4,
+      "adj_ebitda": 7.7,
+      "adj_ebit": -172.1,
+      "net_cash_interest_paid": null,
+      "capex": 254.0,
+      "operating_cash_flow": null,
+      "free_cash_flow": -415.0,
+      "cash": 247.4,
+      "gross_debt": 1629.8,
+      "net_debt": 1381.0,
+      "liquidity": 248.0,
+      "reported_net_leverage": 8.3,
+      "wholesale_volumes": 3352.0,
+      "source": "AML Q3 2025 results (29 Oct 2025)"
+    },
+    "2026": {
+      "period": "9M2026",
+      "period_type": "ytd",
+      "revenue": 1017.3,
+      "gross_profit": 358.0,
+      "adj_ebitda": 132.6,
+      "adj_ebit": -133.8,
+      "net_cash_interest_paid": null,
+      "capex": null,
+      "operating_cash_flow": null,
+      "free_cash_flow": -225.2,
+      "cash": null,
+      "gross_debt": null,
+      "net_debt": 1570.0,
+      "liquidity": 321.6,
+      "reported_net_leverage": 6.7,
+      "wholesale_volumes": 3762.0,
+      "source": "AML Q3 2026 results (28 Oct 2026); net debt reported as GBP 1.57bn"
+    }
+  },
+  "interest_run_rate": 196.8,
+  "notes_2029_gbp": 1354.47,
+  "projection": {
+    "base": [
+      {
+        "year": 2026,
+        "revenue": 1587.3,
+        "ebitda": 247.6,
+        "fcf": -197.2,
+        "interest": 160.0,
+        "net_debt": 1542.0,
+        "liquidity": 349.6,
+        "net_leverage": 6.23,
+        "interest_cover": 1.55,
+        "liquidity_headroom_vs_test": 199.6
+      },
+      {
+        "year": 2027,
+        "revenue": 1714.3,
+        "ebitda": 325.7,
+        "interest": 196.8,
+        "capex": 330.0,
+        "fcf": -221.1,
+        "net_debt": 1763.1,
+        "liquidity": 128.5,
+        "net_leverage": 5.41,
+        "interest_cover": 1.65,
+        "liquidity_headroom_vs_test": -21.5
+      },
+      {
+        "year": 2028,
+        "revenue": 1851.4,
+        "ebitda": 388.8,
+        "interest": 196.8,
+        "capex": 330.0,
+        "fcf": -158.0,
+        "net_debt": 1921.1,
+        "liquidity": -29.5,
+        "net_leverage": 4.94,
+        "interest_cover": 1.98,
+        "liquidity_headroom_vs_test": -179.5
+      }
+    ],
+    "downside": [
+      {
+        "year": 2026,
+        "revenue": 1537.3,
+        "ebitda": 222.6,
+        "fcf": -225.2,
+        "interest": 160.0,
+        "net_debt": 1570.0,
+        "liquidity": 321.6,
+        "net_leverage": 7.05,
+        "interest_cover": 1.39,
+        "liquidity_headroom_vs_test": 171.6
+      },
+      {
+        "year": 2027,
+        "revenue": 1460.4,
+        "ebitda": 189.9,
+        "interest": 196.8,
+        "capex": 280.0,
+        "fcf": -306.9,
+        "net_debt": 1876.9,
+        "liquidity": 14.7,
+        "net_leverage": 9.88,
+        "interest_cover": 0.96,
+        "liquidity_headroom_vs_test": -135.3
+      },
+      {
+        "year": 2028,
+        "revenue": 1504.2,
+        "ebitda": 210.6,
+        "interest": 196.8,
+        "capex": 280.0,
+        "fcf": -286.2,
+        "net_debt": 2163.1,
+        "liquidity": -271.5,
+        "net_leverage": 10.27,
+        "interest_cover": 1.07,
+        "liquidity_headroom_vs_test": -421.5
+      }
+    ]
+  },
+  "recovery": {
+    "stress_ebitda": 210.6,
+    "before": {
+      "ev": 1200.4,
+      "rcf_recovery_pct": 1.0,
+      "notes_recovery_pct": 0.761
+    },
+    "after": {
+      "ev": 1200.4,
+      "ip_value": 420.1,
+      "group_value": 780.3,
+      "hps_recovery_pct": 0.971,
+      "notes_recovery_pct": 0.564
+    }
+  },
+  "debt": [
+    {
+      "instrument": "Senior Secured Notes (USD)",
+      "currency": "USD",
+      "principal_ccy_m": "1050",
+      "principal_gbp_m": "789",
+      "coupon": "10.000% fixed",
+      "maturity": "Mar-2029",
+      "ranking": "Senior secured",
+      "security": "Shared first-ranking security package of the notes",
+      "status": "Outstanding",
+      "source": "FY2025 results going-concern note; March 2024 refinancing RNS"
+    },
+    {
+      "instrument": "Senior Secured Notes (GBP)",
+      "currency": "GBP",
+      "principal_ccy_m": "565",
+      "principal_gbp_m": "565",
+      "coupon": "10.375% fixed",
+      "maturity": "Mar-2029",
+      "ranking": "Senior secured",
+      "security": "Shared first-ranking security package of the notes",
+      "status": "Outstanding",
+      "source": "FY2025 results going-concern note; March 2024 refinancing RNS"
+    },
+    {
+      "instrument": "Senior Secured Term Loan (HPS)",
+      "currency": "GBP",
+      "principal_ccy_m": "450",
+      "principal_gbp_m": "450",
+      "coupon": "SONIA + 6.75%",
+      "maturity": "Jul-2031",
+      "ranking": "Senior secured; first claim on assets in new subsidiary",
+      "security": "Assets in a newly incorporated subsidiary plus certain other group assets",
+      "status": "Drawn Jul-2026",
+      "source": "New GBP550m debt financing RNS (22 Jul 2026)"
+    },
+    {
+      "instrument": "Delayed Draw Term Loan (HPS)",
+      "currency": "GBP",
+      "principal_ccy_m": "100",
+      "principal_gbp_m": "100",
+      "coupon": "SONIA + 6.75%",
+      "maturity": "Jul-2031",
+      "ranking": "Same as SSTL",
+      "security": "Same as SSTL; reportedly conditional on branding-rights transaction",
+      "status": "Undrawn",
+      "source": "New GBP550m debt financing RNS (22 Jul 2026); press reports Aug 2026"
+    },
+    {
+      "instrument": "Permitted junior debt capacity",
+      "currency": "GBP",
+      "principal_ccy_m": "100",
+      "principal_gbp_m": "100",
+      "coupon": "n/a",
+      "maturity": "n/a",
+      "ranking": "Junior to the HPS financing",
+      "security": "n/a",
+      "status": "Capacity only",
+      "source": "New GBP550m debt financing RNS (22 Jul 2026)"
+    },
+    {
+      "instrument": "Super senior RCF",
+      "currency": "GBP",
+      "principal_ccy_m": "170",
+      "principal_gbp_m": "170",
+      "coupon": "n/a",
+      "maturity": "Dec-2028",
+      "ranking": "Super senior",
+      "security": "Shared security",
+      "status": "Repaid and cancelled Jul-2026",
+      "source": "March 2024 refinancing RNS; HPS financing RNS"
+    },
+    {
+      "instrument": "Yew Tree Consortium facility",
+      "currency": "GBP",
+      "principal_ccy_m": "50",
+      "principal_gbp_m": "50",
+      "coupon": "n/a",
+      "maturity": "n/a",
+      "ranking": "Secured on a previously unencumbered asset",
+      "security": "Previously unencumbered operating asset",
+      "status": "\u00a320m drawn; repaid and cancelled Jul-2026",
+      "source": "Fitch action (Apr 2026); HPS financing RNS"
+    }
+  ]
+}
